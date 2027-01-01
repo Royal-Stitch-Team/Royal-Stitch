@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Measurements | Royal Stitch</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/measurements.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo/logo-trimmed.jpg" alt="Royal Stitch">
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="measurements.html" aria-current="page">Custom Measurements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" type="button" aria-label="Search" aria-expanded="false" aria-controls="site-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+        </button>
+        <a class="icon-button" href="shop.html" aria-label="Cart and order">
+          <span class="cart-count" hidden></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+        </a>
+        <button class="icon-button menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <form class="search-form" id="site-search" action="collections.html" role="search" hidden>
+      <input type="search" name="q" placeholder="Search outfits and fabrics" aria-label="Search outfits and fabrics">
+      <button type="submit">Search</button>
+    </form>
+  </header>
+
+<main class="measurements-page">
+    <!-- Figure and tapes are drawn once here and reused below -->
+    <svg class="sprite" width="0" height="0" aria-hidden="true">
+      <symbol id="human" viewBox="0 0 200 440">
+        <ellipse cx="100" cy="37" rx="20" ry="26"/>
+        <path d="M91 58C91 70 89 74 82 77C72 81 64 81 60 90L68 128C66 141 70 150 74 162C77 172 76 181 72 192C66 205 63 216 64 232C65 265 72 300 76 324C78 338 74 350 76 368C78 390 83 404 84 415C83 423 74 427 74 433L93 433C96 428 94 421 94 414C95 395 98 375 96 355C95 340 94 330 95 320C97 290 99 265 100 244C101 265 103 290 105 320C106 330 105 340 104 355C102 375 105 395 106 414C106 421 104 428 107 433L126 433C126 427 117 423 116 415C117 404 122 390 124 368C126 350 122 338 124 324C128 300 135 265 136 232C137 216 134 205 128 192C124 181 123 172 126 162C130 150 134 141 132 128L140 90C136 81 128 81 118 77C111 74 109 70 109 58Z"/>
+        <path d="M63 86C52 89 49 102 48 118C46 140 43 154 40 172C36 195 33 214 31 232C27 240 25 253 29 259C32 262 34 255 35 250C35 257 38 263 41 259C45 251 43 240 41 234C46 216 51 196 54 177C59 161 62 146 65 130C67 115 71 101 69 92Z"/>
+        <path d="M63 86C52 89 49 102 48 118C46 140 43 154 40 172C36 195 33 214 31 232C27 240 25 253 29 259C32 262 34 255 35 250C35 257 38 263 41 259C45 251 43 240 41 234C46 216 51 196 54 177C59 161 62 146 65 130C67 115 71 101 69 92Z" transform="matrix(-1 0 0 1 200 0)"/>
+      </symbol>
+      <g id="tape-bust">
+        <path class="tape-back" d="M67 124Q100 112 133 124"/>
+        <path class="tape-band" d="M67 124Q100 140 133 124M100 132q8 12 4 30"/>
+        <path class="tape-marks" d="M67 124Q100 140 133 124M100 132q8 12 4 30"/>
+      </g>
+      <g id="tape-waist">
+        <path class="tape-back" d="M75 172Q100 163 125 172"/>
+        <path class="tape-band" d="M75 172Q100 182 125 172M100 177q8 10 4 28"/>
+        <path class="tape-marks" d="M75 172Q100 182 125 172M100 177q8 10 4 28"/>
+      </g>
+      <g id="tape-hips">
+        <path class="tape-back" d="M65 218Q100 204 135 218"/>
+        <path class="tape-band" d="M65 218Q100 236 135 218M100 227q8 12 4 30"/>
+        <path class="tape-marks" d="M65 218Q100 236 135 218M100 227q8 12 4 30"/>
+      </g>
+    </svg>
+
+    <section class="page-hero" style="--hero-image: url('../images/hero/measurement-hero.p');">
+      <div class="page-hero-content">
+        <h1>Custom Measurements</h1>
+        <p>Your style, perfectly tailored.</p>
+      </div>
+    </section>
+
+    <div class="guide-grid">
+      <section class="guide-column" id="size-guide">
+        <h2>Size Guide</h2>
+        <p>Find your perfect fit with our comprehensive size guide.</p>
+        <button class="measurements-button" type="button" data-open-size aria-haspopup="dialog">View Size Guide <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+        <div class="table-wrap">
+          <table class="size-table">
+            <caption>Women's sizes (inches)</caption>
+            <thead><tr><th>Size</th><th>Bust</th><th>Waist</th><th>Hips</th></tr></thead>
+            <tbody>
+            <tr><th>XS</th><td>32</td><td>26</td><td>36</td></tr>
+            <tr><th>S</th><td>34</td><td>28</td><td>38</td></tr>
+            <tr><th>M</th><td>36</td><td>30</td><td>40</td></tr>
+              <tr><td colspan="4">…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="guide-column">
+        <h2>Measurement Guide</h2>
+        <p>Learn how to take your measurements accurately.</p>
+        <svg class="figure" viewBox="0 0 200 440" role="img" aria-label="Human figure with measuring tapes around the bust, waist and hips">
+          <use href="#human"/><use href="#tape-bust"/><use href="#tape-waist"/><use href="#tape-hips"/>
+        </svg>
+        <button class="measurements-button" type="button" data-open-guide aria-haspopup="dialog">View Guide <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-logo" href="index.html"><img src="images/logo/logo-trimmed.jpg" alt="Royal Stitch"></a>
+        <ul class="social">
+          <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+          <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+          <li><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></li>
+          <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Quick Links</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Our Services</h2>
+        <ul class="footer-links">
+          <li><a href="measurements.html">Custom Tailoring</a></li>
+          <li><a href="collections.html">Ready-Made Outfits</a></li>
+          <li><a href="collections.html?tab=fabrics">Fabrics & Materials</a></li>
+          <li><a href="measurements.html#size-guide">Size Guide</a></li>
+          <li><a href="shop.html">Place an Order</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h2>Contact Information</h2>
+        <div class="contact-row">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><h3>Our Location</h3><p>University of Abuja, Abuja, Nigeria</p></div>
+        </div>
+        <div class="contact-row">
+          <i class="fa-solid fa-headset"></i>
+          <div><h3>Contact Info</h3><p>hello@royalstitch.com<br>+234 906 534 9897</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 All Rights Reserved.</p>
+      <p><a href="privacy.html">Privacy Policy</a> <span>/</span> <a href="#">Terms &amp; Conditions</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/measurements.js"></script>
+</body>
+</html>
