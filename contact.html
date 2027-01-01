@@ -43,9 +43,300 @@
     </form>
   </header>
 
-   <main>
+<main class="contact-page">
 
-   </main>
+    <!-- Hero -->
+    <section
+      class="page-hero"
+      style="--hero-image: url('../images/hero/contact-hero.png');"
+    >
+      <div class="page-hero-content">
+
+        <h1>Let's Talk Style.</h1>
+
+        <p>
+          Have a question or need a little styling inspiration?
+          We'd love to hear from you.
+        </p>
+
+        <button
+          class="contact-button contact-button-primary"
+          type="button"
+          data-open-consultation
+        >
+          Book a Style Consultation
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- Inquiries -->
+    <section class="inquiry-section" id="inquiry-options">
+
+      <div class="section-heading">
+        <h2>How Can We Help You?</h2>
+        <p>
+          Choose an option below and we'll help you get started.
+        </p>
+      </div>
+
+      <div class="inquiry-grid">
+
+        <!-- Product Inquiries -->
+        <button
+          class="inquiry-card"
+          type="button"
+          data-inquiry="product"
+          aria-haspopup="dialog"
+        >
+          <span class="inquiry-icon">
+            <i class="fa-solid fa-shirt" aria-hidden="true"></i>
+          </span>
+
+          <span class="inquiry-card-title">Product Inquiries</span>
+
+          <span class="inquiry-card-description">
+            Questions about our outfits, fabrics and collections.
+          </span>
+
+          <span class="inquiry-card-link">
+            Make an Inquiry
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </span>
+        </button>
+
+
+        <!-- Custom Outfit Inquiries -->
+        <button
+          class="inquiry-card"
+          type="button"
+          data-inquiry="custom"
+          aria-haspopup="dialog"
+        >
+          <span class="inquiry-icon">
+            <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+          </span>
+
+          <span class="inquiry-card-title">Custom Outfit Inquiries</span>
+
+          <span class="inquiry-card-description">
+            Have an outfit in mind? Let's bring your vision to life.
+          </span>
+
+          <span class="inquiry-card-link">
+            Make an Inquiry
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </span>
+        </button>
+
+
+        <!-- Order Assistance -->
+        <button
+          class="inquiry-card"
+          type="button"
+          data-inquiry="order"
+          aria-haspopup="dialog"
+        >
+          <span class="inquiry-icon">
+            <i class="fa-solid fa-box-open" aria-hidden="true"></i>
+          </span>
+
+          <span class="inquiry-card-title">Order Assistance</span>
+
+          <span class="inquiry-card-description">
+            Need help with an existing order? We're happy to assist.
+          </span>
+
+          <span class="inquiry-card-link">
+            Get Assistance
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </span>
+        </button>
+
+
+        <!-- General Questions -->
+        <button
+          class="inquiry-card"
+          type="button"
+          data-inquiry="general"
+          aria-haspopup="dialog"
+        >
+          <span class="inquiry-icon">
+            <i class="fa-solid fa-circle-question" aria-hidden="true"></i>
+          </span>
+
+          <span class="inquiry-card-title">General Questions</span>
+
+          <span class="inquiry-card-description">
+            Have something else in mind? Send us your questions.
+          </span>
+
+          <span class="inquiry-card-link">
+            Ask a Question
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </span>
+        </button>
+
+      </div>
+    </section>
+
+
+    <div
+      class="contact-modal-overlay"
+      id="contact-modal"
+      aria-hidden="true"
+    >
+      <div
+        class="contact-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+        aria-describedby="modal-description"
+        tabindex="-1"
+      >
+
+        <button
+          class="modal-close"
+          type="button"
+          aria-label="Close form"
+          data-close-modal
+        >
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+
+        <div class="modal-heading">
+          <span class="contact-eyebrow">ROYAL STITCH</span>
+
+          <h2 id="modal-title">Send an Inquiry</h2>
+
+          <p id="modal-description">
+            Complete the form below and tell us how we can help.
+          </p>
+        </div>
+
+        <form id="contact-inquiry-form">
+
+          <div
+            class="modal-form-fields"
+            id="modal-form-fields"></div>
+
+          <p
+            class="form-error"
+            id="form-error"
+            role="alert"
+            hidden></p>
+
+          <div class="modal-form-actions">
+
+            <button
+              class="contact-button contact-button-secondary"
+              type="button"
+              data-close-modal
+            >
+              Cancel
+            </button>
+
+            <button
+              class="contact-button contact-button-primary"
+              type="submit"
+              id="modal-submit"
+            >
+              Submit Inquiry
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+
+          </div>
+        </form>
+
+      </div>
+    </div>
+
+    <div
+      class="contact-notification"
+      id="contact-notification"
+      role="status"
+      aria-live="polite"
+      hidden
+    >
+      <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+      <span id="notification-message"></span>
+    </div>
+
+
+<section class="connect-section" id="connect">
+
+  <div class="connect-container">
+
+    <h2>Connect With Us</h2>
+
+    <div class="connect-grid">
+
+      <div class="connect-item">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+
+        <div class="connect-details">
+          <h3>WhatsApp</h3>
+          <a href="https://wa.me/2349065349897" target="_blank" rel="noopener noreferrer">
+            +234 906 534 9897
+          </a><br>
+          <a href="https://wa.me/2348103684044" target="_blank" rel="noopener noreferrer">
+            +234 810 368 4044
+          </a>
+        </div>
+      </div>
+
+      <div class="connect-item">
+        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+
+        <div class="connect-details">
+          <h3>Call Us</h3>
+          <a href="tel:+2349065349897">
+            +234 906 534 9897
+          </a><br>
+          <a href="tel:+2348103684044">
+            +234 810 368 4044
+          </a>
+        </div>
+      </div>
+
+      <div class="connect-item">
+        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+
+        <div class="connect-details">
+          <h3>Email Us</h3>
+          <a href="mailto:hello@royalstitch.com">
+            hello@royalstitch.com
+          </a>
+        </div>
+      </div>
+
+      <div class="connect-item">
+        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+
+        <div class="connect-details">
+          <h3>Visit Us</h3>
+          <p>123 Fashion Way,<br>Abuja, Nigeria</p>
+        </div>
+      </div>
+
+      <div class="connect-item connect-hours">
+
+        <div class="connect-details">
+          <h3>Our Hours</h3>
+          <p>Mon – Sat<br>9AM – 7PM</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  </main>
 
   <!-- Footer -->
   <footer class="site-footer">
@@ -93,7 +384,7 @@
     </div>
     <div class="footer-bottom">
       <p>Copyright &copy; 2026 All Rights Reserved.</p>
-      <p><a href="privacy.html">Privacy Policy</a> <span>/</span> <a href="#">Terms &amp; Conditions</a></p>
+      <p><a href="privacy.html">Privacy Policy</a> <span>/</span> <a href="terms.html">Terms &amp; Conditions</a></p>
     </div>
   </footer>
 
